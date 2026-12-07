@@ -1,0 +1,7 @@
+.env
+__pycache__/
+.pytest_cache/
+.venv/
+*.sqlite3*
+.ipynb_checkpoints/
+wokwi/shelf-*/main.py

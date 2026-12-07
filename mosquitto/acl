@@ -1,0 +1,12 @@
+user backend
+topic read warehouse/+/telemetry
+topic read warehouse/+/availability
+topic read warehouse/+/ack
+topic write warehouse/+/command
+topic write warehouse/+/receipt
+
+pattern write warehouse/%u/telemetry
+pattern write warehouse/%u/availability
+pattern write warehouse/%u/ack
+pattern read warehouse/%u/command
+pattern read warehouse/%u/receipt

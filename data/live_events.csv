@@ -1,0 +1,105 @@
+id,ts,device_id,kind,status,detail
+1,1796579878.6655135,shelf-01,offline,OPEN,no fresh telemetry
+2,1796579878.6655135,shelf-02,offline,OPEN,no fresh telemetry
+3,1796579878.6655135,shelf-03,offline,OPEN,no fresh telemetry
+4,1796582693.938046,shelf-01,offline,CLOSED,fresh telemetry
+5,1796582693.938046,shelf-01,low_stock,OPEN,0 units
+6,1796582693.938046,shelf-01,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+7,1796582706.1090796,shelf-01,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+8,1796582720.1090946,shelf-02,offline,CLOSED,fresh telemetry
+9,1796582720.1090946,shelf-02,low_stock,OPEN,0 units
+10,1796582720.1090946,shelf-02,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+11,1796582722.4206731,shelf-01,low_stock,CLOSED,50 units
+12,1796582722.4206731,shelf-01,overcapacity,OPEN,50 units
+13,1796582722.4206731,shelf-01,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+14,1796582744.77723,shelf-03,offline,CLOSED,fresh telemetry
+15,1796582744.77723,shelf-03,low_stock,OPEN,0 units
+16,1796582744.77723,shelf-03,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+17,1796582805.5154898,shelf-03,sensor_error,OPEN,missing reading
+18,1796582853.526295,shelf-01,offline,OPEN,MQTT LWT offline
+19,1796582853.5392532,shelf-02,offline,OPEN,MQTT LWT offline
+20,1796582864.6363726,shelf-01,offline,CLOSED,fresh telemetry
+21,1796582864.6603408,shelf-02,offline,CLOSED,fresh telemetry
+22,1796583068.1800196,shelf-01,sensor_error,OPEN,missing reading
+23,1796583139.2318761,shelf-03,offline,OPEN,MQTT LWT offline
+24,1796583139.2423618,shelf-02,offline,OPEN,MQTT LWT offline
+25,1796583149.423622,shelf-03,offline,CLOSED,fresh telemetry
+26,1796583151.0827658,shelf-02,offline,CLOSED,fresh telemetry
+27,1796583308.3721833,shelf-01,offline,OPEN,no fresh telemetry
+28,1796583312.3795621,shelf-02,offline,OPEN,no fresh telemetry
+29,1796583316.3921413,shelf-03,offline,OPEN,no fresh telemetry
+30,1796583767.9848495,shelf-01,offline,CLOSED,fresh telemetry
+31,1796583767.9848495,shelf-01,low_stock,OPEN,0 units
+32,1796583767.9848495,shelf-01,overcapacity,CLOSED,0 units
+33,1796583767.9848495,shelf-01,sensor_error,CLOSED,missing reading
+34,1796583794.17433,shelf-02,offline,CLOSED,fresh telemetry
+35,1796583819.3527107,shelf-03,offline,CLOSED,fresh telemetry
+36,1796583819.3527107,shelf-03,sensor_error,CLOSED,missing reading
+37,1796583922.8848546,shelf-03,low_stock,CLOSED,56 units
+38,1796583922.8848546,shelf-03,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+39,1796584023.354798,shelf-03,overcapacity,OPEN,100 units
+40,1796584023.354798,shelf-03,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+41,1796584027.6179287,shelf-02,low_stock,CLOSED,25 units
+42,1796584027.6179287,shelf-02,overcapacity,OPEN,25 units
+43,1796584033.8622277,shelf-03,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+44,1796584039.269676,shelf-03,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+45,1796584099.5815542,shelf-01,low_stock,CLOSED,10 units
+46,1796584397.7289064,shelf-02,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+47,1796584408.176544,shelf-02,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+48,1796584545.7618215,shelf-02,low_stock,OPEN,0 units
+49,1796584545.7618215,shelf-02,overcapacity,CLOSED,0 units
+50,1796584545.7618215,shelf-02,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+51,1796584668.6976793,shelf-02,storage,OPEN,temperature or humidity out of range
+52,1796584735.7983387,shelf-02,low_stock,CLOSED,25 units
+53,1796584735.7983387,shelf-02,overcapacity,OPEN,25 units
+54,1796584735.7983387,shelf-02,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+55,1796585017.4993079,shelf-01,low_stock,OPEN,0 units
+56,1796585017.4993079,shelf-01,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+57,1796585027.682549,shelf-02,low_stock,OPEN,0 units
+58,1796585027.682549,shelf-02,overcapacity,CLOSED,0 units
+59,1796585027.682549,shelf-02,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+60,1796585039.7742217,shelf-03,low_stock,OPEN,0 units
+61,1796585039.7742217,shelf-03,overcapacity,CLOSED,0 units
+62,1796585039.7742217,shelf-03,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+63,1796585070.803327,shelf-01,low_stock,CLOSED,50 units
+64,1796585070.803327,shelf-01,overcapacity,OPEN,50 units
+65,1796585070.803327,shelf-01,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+66,1796585091.3411708,shelf-02,low_stock,CLOSED,25 units
+67,1796585091.3411708,shelf-02,overcapacity,OPEN,25 units
+68,1796585091.3411708,shelf-02,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+69,1796585096.6654432,shelf-02,overcapacity,CLOSED,4 units
+70,1796585096.6654432,shelf-02,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+71,1796585101.7283173,shelf-02,low_stock,OPEN,0 units
+72,1796585101.7283173,shelf-02,storage,CLOSED,temperature or humidity out of range
+73,1796585152.2461627,shelf-02,sensor_error,OPEN,missing reading
+74,1796585157.7087302,shelf-01,low_stock,OPEN,0 units
+75,1796585157.7087302,shelf-01,overcapacity,CLOSED,0 units
+76,1796585157.7087302,shelf-01,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+77,1796585238.3079345,shelf-01,low_stock,CLOSED,17 units
+78,1796585238.3079345,shelf-01,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+79,1796585249.8837528,shelf-03,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+80,1796585255.696209,shelf-03,low_stock,CLOSED,41 units
+81,1796585493.4617999,shelf-01,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+82,1796585609.8602858,shelf-03,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+83,1796585854.777869,shelf-02,offline,OPEN,no fresh telemetry
+84,1796585967.0410914,shelf-02,offline,CLOSED,fresh telemetry
+85,1796585967.0410914,shelf-02,low_stock,CLOSED,10 units
+86,1796585967.0410914,shelf-02,sensor_error,CLOSED,missing reading
+87,1796586453.138774,shelf-01,low_stock,OPEN,4 units
+88,1796586453.138774,shelf-01,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+89,1796586458.3364828,shelf-01,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+90,1796586571.8024645,shelf-01,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+91,1796586576.8907068,shelf-01,low_stock,CLOSED,34 units
+92,1796586576.8907068,shelf-01,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+93,1796586756.524172,shelf-01,low_stock,OPEN,3 units
+94,1796586756.524172,shelf-01,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+95,1796586766.8112864,shelf-01,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+96,1796586969.3776574,shelf-01,low_stock,CLOSED,27 units
+97,1796586969.3776574,shelf-01,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+98,1796586974.5285516,shelf-01,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+99,1796587023.440577,shelf-02,storage,OPEN,temperature or humidity out of range
+100,1796587154.2627888,shelf-02,storage,CLOSED,temperature or humidity out of range
+101,1796587189.1660802,shelf-03,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+102,1796587288.2452245,shelf-03,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+103,1796587354.4238222,shelf-03,offline,OPEN,no fresh telemetry
+104,1796587485.4703915,shelf-01,sensor_error,OPEN,missing reading

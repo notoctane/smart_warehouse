@@ -1,0 +1,18 @@
+id,ts,device_id,kind,status,detail
+1,1795416000.0,shelf-01,storage,OPEN,temperature or humidity out of range
+2,1795416120.0,shelf-01,storage,CLOSED,temperature or humidity out of range
+3,1795431000.0,shelf-01,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+4,1795431060.0,shelf-01,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+5,1795845600.0,shelf-01,low_stock,OPEN,4 units
+6,1795856400.0,shelf-01,low_stock,CLOSED,22 units
+7,1795917600.0,shelf-01,low_stock,OPEN,5 units
+8,1795416000.0,shelf-02,storage,OPEN,temperature or humidity out of range
+9,1795416120.0,shelf-02,storage,CLOSED,temperature or humidity out of range
+10,1795431000.0,shelf-02,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+11,1795431060.0,shelf-02,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+12,1795924800.0,shelf-02,low_stock,OPEN,3 units
+13,1795416000.0,shelf-03,storage,OPEN,temperature or humidity out of range
+14,1795416120.0,shelf-03,storage,CLOSED,temperature or humidity out of range
+15,1795431000.0,shelf-03,sensor_mismatch,OPEN,weight and height estimates differ >25 pp
+16,1795431060.0,shelf-03,sensor_mismatch,CLOSED,weight and height estimates differ >25 pp
+17,1795975200.0,shelf-03,low_stock,OPEN,6 units
