@@ -26,7 +26,7 @@ ESP32 shelf-03 ─┘       ▲              │        │            │
 
 Пороги температуры 15–25 °C и влажности 30–65% — учебные допущения для условных товаров. Высота свободной полки 100 см, минимальное измеряемое расстояние 2 см. Алгоритмы и ограничения: [docs/architecture.md](docs/architecture.md). API и сообщения: [docs/protocol.md](docs/protocol.md).
 
-## 1. Запуск на Windows (как семинар 5)
+## 1. Запуск на Windows
 
 Нужны Docker Desktop (Linux containers), Python **3.11**, VS Code, расширения Python, Jupyter и Wokwi. Для локального MQTT требуется работающий Private IoT Gateway в Wokwi for VS Code. Не используйте публичный брокер и не открывайте порт 1883 в Интернет.
 
